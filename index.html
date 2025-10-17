@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗕𝗬 𝗞𝗬𝗬𝗪𝗘</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px 0;
+            border-bottom: 1px solid #333;
+        }
+        
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid #ff9800;
+            box-shadow: 0 0 15px rgba(255, 152, 0, 0.3);
+        }
+        
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #ff9800;
+            text-shadow: 0 0 10px rgba(255, 152, 0, 0.3);
+        }
+        
+        .subtitle {
+            color: #aaa;
+            font-size: 1rem;
+        }
+        
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .payment-card {
+            background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #333;
+        }
+        
+        .payment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+        }
+        
+        .payment-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #333;
+        }
+        
+        .payment-icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .gopay-icon {
+            background-color: #00a9ff;
+            color: white;
+        }
+        
+        .dana-icon {
+            background-color: #118eea;
+            color: white;
+        }
+        
+        .qris-icon {
+            background-color: #ff5722;
+            color: white;
+        }
+        
+        .payment-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+        
+        .payment-details {
+            margin-top: 10px;
+        }
+        
+        .payment-number {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 8px 0;
+            color: #ff9800;
+        }
+        
+        .payment-name {
+            color: #bbb;
+            margin-bottom: 10px;
+        }
+        
+        .qris-image {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            margin: 15px auto;
+            display: block;
+            border: 1px solid #444;
+        }
+        
+        .copy-btn {
+            background-color: #ff9800;
+            color: #121212;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+        
+        .copy-btn:hover {
+            background-color: #ffb74d;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px 0;
+            color: #777;
+            font-size: 0.9rem;
+            border-top: 1px solid #333;
+        }
+        
+        @media (max-width: 600px) {
+            .payment-methods {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://files.catbox.moe/utqz8b.jpg" alt="Logo" class="logo">
+            <h1>Payment Gateway</h1>
+            <p class="subtitle">Silakan pilih metode pembayaran yang tersedia</p>
+        </header>
+        
+        <div class="payment-methods">
+            <div class="payment-card">
+                <div class="payment-header">
+                    <div class="payment-icon gopay-icon">G</div>
+                    <h2 class="payment-title">GoPay</h2>
+                </div>
+                <div class="payment-details">
+                    <p class="payment-number">081574757113</p>
+                    <p class="payment-name">AN: FAHRI</p>
+                    <button class="copy-btn" data-number="081574757113">Salin Nomor</button>
+                </div>
+            </div>
+            
+            <div class="payment-card">
+                <div class="payment-header">
+                    <div class="payment-icon dana-icon">D</div>
+                    <h2 class="payment-title">DANA</h2>
+                </div>
+                <div class="payment-details">
+                    <p class="payment-number">087874744351</p>
+                    <p class="payment-name">AN: INA W******</p>
+                    <button class="copy-btn" data-number="087874744351">Salin Nomor</button>
+                </div>
+            </div>
+            
+            <div class="payment-card">
+                <div class="payment-header">
+                    <div class="payment-icon qris-icon">Q</div>
+                    <h2 class="payment-title">QRIS</h2>
+                </div>
+                <div class="payment-details">
+                    <img src="https://files.catbox.moe/l82nhi.jpg" alt="QR Code" class="qris-image">
+                    <p class="payment-name">Scan QR Code di atas untuk pembayaran</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Terima kasih atas pembayaran Anda</p>
+        </footer>
+    </div>
+
+    <script>
+        // Fungsi untuk menyalin nomor pembayaran
+        document.querySelectorAll('.copy-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const number = this.getAttribute('data-number');
+                if (number) {
+                    navigator.clipboard.writeText(number).then(() => {
+                        const originalText = this.textContent;
+                        this.textContent = 'Tersalin!';
+                        setTimeout(() => {
+                            this.textContent = originalText;
+                        }, 2000);
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
